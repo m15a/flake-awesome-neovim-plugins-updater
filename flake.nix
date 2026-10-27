@@ -40,6 +40,7 @@
         pkgs: with pkgs; [
           luajit.pkgs.readline
           fennel-ls
+          secretspec
         ];
       treefmtConfig.programs = {
         nixfmt.enable = true;
