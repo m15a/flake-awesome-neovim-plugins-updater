@@ -44,7 +44,6 @@
         ];
       treefmtConfig.programs = {
         nixfmt.enable = true;
-        nixfmt.width = 88;
         rumdl-format.enable = true;
       };
     };
